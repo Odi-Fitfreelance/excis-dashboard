@@ -1,0 +1,180 @@
+[2025-11-09 12:36:54] INFO django.utils.autoreload run_with_reloader:667 - Watching for file changes with StatReloader
+[2025-11-09 12:37:01] INFO django.server log_message:213 - "GET / HTTP/1.1" 302 0
+[2025-11-09 12:37:01] INFO django.server log_message:213 - "GET /dashboard/ HTTP/1.1" 302 0
+[2025-11-09 12:37:01] INFO django.server log_message:213 - "GET /accounts/login/?next=/dashboard/ HTTP/1.1" 200 4310
+[2025-11-09 12:37:02] INFO django.server log_message:213 - "GET /static/images/logo.png HTTP/1.1" 200 21108
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1693)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1700)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1697)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1696)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1694)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1701)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1704)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1698)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1705)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1695)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1702)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1699)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1706)
+[2025-11-09 12:37:03] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 1703)
+[2025-11-09 12:37:18] INFO django.server log_message:213 - "POST /accounts/login/?next=/dashboard/ HTTP/1.1" 302 0
+[2025-11-09 12:37:18] INFO django.server log_message:213 - "GET /dashboard/ HTTP/1.1" 200 46891
+[2025-11-09 12:37:18] WARNING django.server log_message:213 - "GET /static/images/user.jpg HTTP/1.1" 404 1972
+[2025-11-09 12:37:18] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic1.jpg
+[2025-11-09 12:37:18] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic2.jpg
+[2025-11-09 12:37:18] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic3.jpg
+[2025-11-09 12:37:19] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic4.jpg
+[2025-11-09 12:37:19] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic1.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:37:19] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic5.jpg
+[2025-11-09 12:37:19] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic2.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:37:19] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic3.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:37:19] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 12:37:19] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic6.jpg
+[2025-11-09 12:37:19] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic4.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:37:19] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic5.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:37:19] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic6.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:37:26] INFO django.server log_message:213 - "GET /accounts/users/ HTTP/1.1" 200 81447
+[2025-11-09 12:37:26] WARNING django.server log_message:213 - "GET /static/images/user.jpg HTTP/1.1" 404 1972
+[2025-11-09 12:37:26] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic1.jpg
+[2025-11-09 12:37:26] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic2.jpg
+[2025-11-09 12:37:26] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic5.jpg
+[2025-11-09 12:37:26] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic1.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:26] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic3.jpg
+[2025-11-09 12:37:26] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 12:37:26] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic4.jpg
+[2025-11-09 12:37:26] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic2.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:26] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic5.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:26] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic3.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:26] WARNING django.server log_message:213 - "GET /static/icons/bootstrap-icons/font/fonts/bootstrap-icons.woff2?8bd4575acf83c7696dc7a14a966660a3 HTTP/1.1" 404 2122
+[2025-11-09 12:37:26] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic4.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:26] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic6.jpg
+[2025-11-09 12:37:26] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic6.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:26] WARNING django.server log_message:213 - "GET /static/icons/bootstrap-icons/font/fonts/bootstrap-icons.woff?8bd4575acf83c7696dc7a14a966660a3 HTTP/1.1" 404 2119
+[2025-11-09 12:37:30] INFO django.server log_message:213 - "GET /customers/ HTTP/1.1" 200 62814
+[2025-11-09 12:37:30] WARNING django.server log_message:213 - "GET /static/images/user.jpg HTTP/1.1" 404 1972
+[2025-11-09 12:37:30] WARNING django.request log_response:253 - Not Found: /customers/images/demo/pic1.jpg
+[2025-11-09 12:37:30] WARNING django.request log_response:253 - Not Found: /customers/images/demo/pic2.jpg
+[2025-11-09 12:37:30] WARNING django.request log_response:253 - Not Found: /customers/images/demo/pic3.jpg
+[2025-11-09 12:37:30] WARNING django.request log_response:253 - Not Found: /customers/images/demo/pic4.jpg
+[2025-11-09 12:37:30] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 12:37:30] WARNING django.server log_message:213 - "GET /customers/images/demo/pic1.jpg HTTP/1.1" 404 7456
+[2025-11-09 12:37:30] WARNING django.server log_message:213 - "GET /customers/images/demo/pic2.jpg HTTP/1.1" 404 7456
+[2025-11-09 12:37:30] WARNING django.request log_response:253 - Not Found: /customers/images/demo/pic5.jpg
+[2025-11-09 12:37:30] WARNING django.server log_message:213 - "GET /customers/images/demo/pic3.jpg HTTP/1.1" 404 7456
+[2025-11-09 12:37:30] WARNING django.server log_message:213 - "GET /customers/images/demo/pic4.jpg HTTP/1.1" 404 7456
+[2025-11-09 12:37:30] WARNING django.request log_response:253 - Not Found: /customers/images/demo/pic6.jpg
+[2025-11-09 12:37:30] WARNING django.server log_message:213 - "GET /customers/images/demo/pic5.jpg HTTP/1.1" 404 7456
+[2025-11-09 12:37:30] WARNING django.server log_message:213 - "GET /customers/images/demo/pic6.jpg HTTP/1.1" 404 7456
+[2025-11-09 12:37:45] INFO django.server log_message:213 - "GET /accounts/users/ HTTP/1.1" 200 81447
+[2025-11-09 12:37:45] WARNING django.server log_message:213 - "GET /static/images/user.jpg HTTP/1.1" 404 1972
+[2025-11-09 12:37:45] WARNING django.server log_message:213 - "GET /static/icons/bootstrap-icons/font/fonts/bootstrap-icons.woff2?8bd4575acf83c7696dc7a14a966660a3 HTTP/1.1" 404 2122
+[2025-11-09 12:37:45] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic3.jpg
+[2025-11-09 12:37:45] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic1.jpg
+[2025-11-09 12:37:45] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic2.jpg
+[2025-11-09 12:37:45] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic4.jpg
+[2025-11-09 12:37:45] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 12:37:45] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic5.jpg
+[2025-11-09 12:37:45] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic3.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:45] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic1.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:45] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic4.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:45] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic2.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:45] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic5.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:37:45] WARNING django.server log_message:213 - "GET /static/icons/bootstrap-icons/font/fonts/bootstrap-icons.woff?8bd4575acf83c7696dc7a14a966660a3 HTTP/1.1" 404 2119
+[2025-11-09 12:37:45] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic6.jpg
+[2025-11-09 12:37:45] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic6.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:56:16] INFO django.utils.autoreload run_with_reloader:667 - Watching for file changes with StatReloader
+[2025-11-09 12:56:20] INFO django.server log_message:213 - "GET / HTTP/1.1" 302 0
+[2025-11-09 12:56:20] INFO django.server log_message:213 - "GET /dashboard/ HTTP/1.1" 200 46891
+[2025-11-09 12:56:20] WARNING django.server log_message:213 - "GET /static/images/user.jpg HTTP/1.1" 404 1972
+[2025-11-09 12:56:21] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6193)
+[2025-11-09 12:56:21] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic1.jpg
+[2025-11-09 12:56:21] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic2.jpg
+[2025-11-09 12:56:21] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic2.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:56:21] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic1.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:56:21] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic3.jpg
+[2025-11-09 12:56:21] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic5.jpg
+[2025-11-09 12:56:21] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6198)
+[2025-11-09 12:56:21] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic4.jpg
+[2025-11-09 12:56:21] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6201)
+[2025-11-09 12:56:21] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6202)
+[2025-11-09 12:56:21] WARNING django.request log_response:253 - Not Found: /dashboard/images/demo/pic6.jpg
+[2025-11-09 12:56:21] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6210)
+[2025-11-09 12:56:21] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic5.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:56:21] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6209)
+[2025-11-09 12:56:21] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6197)
+[2025-11-09 12:56:21] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6215)
+[2025-11-09 12:56:21] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic3.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6206)
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6205)
+[2025-11-09 12:56:22] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic4.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:56:22] WARNING django.server log_message:213 - "GET /dashboard/images/demo/pic6.jpg HTTP/1.1" 404 3779
+[2025-11-09 12:56:21] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6199)
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6196)
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6195)
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6204)
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6207)
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6200)
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6203)
+[2025-11-09 12:56:22] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6208)
+[2025-11-09 12:56:52] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 12:59:24] INFO django.server log_message:213 - "GET /static/images/logo.png HTTP/1.1" 200 21108
+[2025-11-09 12:59:24] INFO django.server log_message:213 - "GET /static/icons/avasta/css/style.css HTTP/1.1" 200 9136
+[2025-11-09 12:59:24] INFO django.server log_message:213 - "GET /static/icons/simple-line-icons/css/simple-line-icons.css HTTP/1.1" 200 14101
+[2025-11-09 12:59:24] INFO django.server log_message:213 - "GET /static/icons/themify-icons/css/themify-icons.css HTTP/1.1" 200 19320
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6895)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6898)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6896)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6900)
+[2025-11-09 12:59:24] INFO django.server log_message:213 - "GET /static/icons/line-awesome/css/line-awesome.min.css HTTP/1.1" 200 112759
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6901)
+[2025-11-09 12:59:24] INFO django.server log_message:213 - "GET /static/icons/material-design-iconic-font/css/materialdesignicons.min.css HTTP/1.1" 200 146874
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6902)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6903)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6894)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6904)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6897)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6899)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6907)
+[2025-11-09 12:59:24] INFO django.server handle_error:81 - - Broken pipe from ('127.0.0.1', 6908)
+[2025-11-09 12:59:28] INFO django.server log_message:213 - "GET /accounts/users/ HTTP/1.1" 200 81447
+[2025-11-09 12:59:28] WARNING django.server log_message:213 - "GET /static/images/user.jpg HTTP/1.1" 404 1972
+[2025-11-09 12:59:28] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic4.jpg
+[2025-11-09 12:59:28] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic1.jpg
+[2025-11-09 12:59:28] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic3.jpg
+[2025-11-09 12:59:28] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic5.jpg
+[2025-11-09 12:59:28] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic2.jpg
+[2025-11-09 12:59:28] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 12:59:29] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic5.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:59:29] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic1.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:59:29] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic3.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:59:29] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic4.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:59:29] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic2.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:59:29] WARNING django.request log_response:253 - Not Found: /accounts/users/images/demo/pic6.jpg
+[2025-11-09 12:59:29] WARNING django.server log_message:213 - "GET /static/icons/bootstrap-icons/font/fonts/bootstrap-icons.woff2?8bd4575acf83c7696dc7a14a966660a3 HTTP/1.1" 404 2122
+[2025-11-09 12:59:29] WARNING django.server log_message:213 - "GET /accounts/users/images/demo/pic6.jpg HTTP/1.1" 404 7258
+[2025-11-09 12:59:29] WARNING django.server log_message:213 - "GET /static/icons/bootstrap-icons/font/fonts/bootstrap-icons.woff?8bd4575acf83c7696dc7a14a966660a3 HTTP/1.1" 404 2119
+[2025-11-09 12:59:58] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 13:00:28] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 13:00:58] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 13:01:28] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 13:01:58] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 13:02:29] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 13:02:45] INFO django.server log_message:213 - "GET /purchase-orders/ HTTP/1.1" 200 110122
+[2025-11-09 13:02:45] WARNING django.server log_message:213 - "GET /static/images/user.jpg HTTP/1.1" 404 1972
+[2025-11-09 13:02:45] WARNING django.request log_response:253 - Not Found: /purchase-orders/images/demo/pic1.jpg
+[2025-11-09 13:02:45] WARNING django.request log_response:253 - Not Found: /purchase-orders/images/demo/pic2.jpg
+[2025-11-09 13:02:45] WARNING django.server log_message:213 - "GET /purchase-orders/images/demo/pic1.jpg HTTP/1.1" 404 6750
+[2025-11-09 13:02:45] WARNING django.server log_message:213 - "GET /purchase-orders/images/demo/pic2.jpg HTTP/1.1" 404 6750
+[2025-11-09 13:02:45] WARNING django.request log_response:253 - Not Found: /purchase-orders/images/demo/pic3.jpg
+[2025-11-09 13:02:45] WARNING django.request log_response:253 - Not Found: /purchase-orders/images/demo/pic4.jpg
+[2025-11-09 13:02:45] WARNING django.request log_response:253 - Not Found: /purchase-orders/images/demo/pic5.jpg
+[2025-11-09 13:02:45] WARNING django.request log_response:253 - Not Found: /purchase-orders/images/demo/pic6.jpg
+[2025-11-09 13:02:45] WARNING django.server log_message:213 - "GET /purchase-orders/images/demo/pic3.jpg HTTP/1.1" 404 6750
+[2025-11-09 13:02:45] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 13:02:45] WARNING django.server log_message:213 - "GET /purchase-orders/images/demo/pic4.jpg HTTP/1.1" 404 6750
+[2025-11-09 13:02:45] WARNING django.server log_message:213 - "GET /purchase-orders/images/demo/pic5.jpg HTTP/1.1" 404 6750
+[2025-11-09 13:02:45] WARNING django.server log_message:213 - "GET /purchase-orders/images/demo/pic6.jpg HTTP/1.1" 404 6750
+[2025-11-09 13:03:15] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 13:03:45] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
+[2025-11-09 13:04:15] INFO django.server log_message:213 - "GET /purchase-orders/api/notifications/ HTTP/1.1" 200 57
